@@ -5,3 +5,5 @@ st.title("Machine Learning")
 st.write("Hello World")
 
 st.write("Deep Learning")
+
+st.write("Gen AI")
